@@ -162,12 +162,6 @@ $(document).ready(function () {
         speed: 1000,
     });
 });
-/*------------------------------------- Infinite Marquee -------------------------------------*/
-document.querySelectorAll('.logos').forEach(function (logosContainer) {
-    const copy = logosContainer.querySelector('.logos-slide').cloneNode(true);
-    logosContainer.appendChild(copy);
-});
-
 /*------------------------------------- Skill Bar Circular -------------------------------------*/
 document.addEventListener("DOMContentLoaded", function () {
     const progressItems = document.querySelectorAll(".progress-item");
@@ -215,6 +209,10 @@ document.addEventListener("DOMContentLoaded", function () {
 /*------------------------------------- Bottom To Top Button -------------------------------------*/
 document.addEventListener('DOMContentLoaded', function () {
     const button = document.querySelector('.bottom-top-button');
+    if (!button) {
+        return;
+    }
+
     window.addEventListener('scroll', () => {
         button.style.display = window.pageYOffset > 100 ? 'block' : 'none';
     });
