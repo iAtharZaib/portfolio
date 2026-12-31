@@ -145,14 +145,14 @@
 
     .resume-sec-row > .education-column {
         order: 2;
-        flex: 0 0 calc(34% - 10px);
-        max-width: calc(34% - 10px);
+        flex: 0 0 calc(38% - 10px);
+        max-width: calc(38% - 10px);
     }
 
     .resume-sec-row > .experience-column {
         order: 1;
-        flex: 0 0 calc(66% - 10px);
-        max-width: calc(66% - 10px);
+        flex: 0 0 calc(62% - 10px);
+        max-width: calc(62% - 10px);
     }
 
     .resume-sec-row > .education-column .bachelor {
